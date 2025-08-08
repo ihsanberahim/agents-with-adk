@@ -12,6 +12,8 @@ Working Directory: @/docs
 ## SEO Expert Agent
 Working Directory: @/seo-expert-agent
 Dependencies:
+- @/seo-expert-agent/requirements.txt
+References:
 - python agent development kit (@agent-development-kit)
 Commands:
 - `source venv/bin/activate`
